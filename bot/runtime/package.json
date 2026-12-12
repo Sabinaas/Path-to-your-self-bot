@@ -1,0 +1,9 @@
+{
+  "name": "marixmap-runtime",
+  "private": true,
+  "type": "module",
+  "description": "Telegram-бот @MarixmapBot: заказы за Stars и приём заказов с сайта в сумах",
+  "scripts": {
+    "start": "bun index.mjs"
+  }
+}

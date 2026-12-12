@@ -2,8 +2,13 @@
 
 Код Telegram-бота @MarixmapBot и приёма заказов с сайта.
 
-## Откуда код
-`runtime/index.mjs` выгружен 12.12.2026 из Railway: проект path-to-yourself, сервис marixmap-runtime, последний успешный деплой 09.11.2026. Это Railway Function: код хранится прямо в настройках сервиса (команда запуска), а не в GitHub. Образ `ghcr.io/railwayapp/function-bun:1.4.4`, среда Bun, база SQLite на томе `/data` (marixmap-data, 500 МБ), проверка здоровья `/health`, заказы с сайта приходят на `/web/...`.
+## Откуда код и как он попадает в бота
+`runtime/index.mjs` выгружен 12.12.2026 из Railway (проект path-to-yourself, сервис marixmap-runtime), где бот работал как Railway Function с 09.11.2026. С 12.12.2026 сервис собирается из этого репозитория: ветка `main`, Root Directory `/bot/runtime`, сборка по `runtime/Dockerfile` (образ oven/bun). Пересборка запускается только при изменениях в `bot/runtime/**`; правки сайта и документов бота не трогают.
+
+База SQLite лежит на томе Railway `/data` (marixmap-data, 500 МБ), бот сам делает резервные копии `/data/backup-*.sqlite`. Проверка здоровья `/health`, заказы с сайта приходят на `/web/...`, домен сервиса marixmap-runtime-production.up.railway.app.
+
+### Откат
+Если сборка из GitHub сломается, в Railway: Deployments → прошлый успешный деплой → Rollback. Исходная Railway Function (образ `ghcr.io/railwayapp/function-bun:1.4.4`, код в команде запуска `./run.sh <base64>`) — деплой 406426a4 от 09.11.2026.
 
 ## Что делает
 - Заказы в боте за Telegram Stars: 510 ⭐ до 11.12.2026, с 11.12 820 ⭐, плюс 102 ⭐ за каждого взрослого.
@@ -18,4 +23,4 @@ TELEGRAM_BOT_TOKEN, ADMIN_USERNAME, ADMIN_SETUP_HASH, ADMIN_SETUP_EXPIRES, DATA_
 В том же проекте есть пустой сервис marixmap-bot: без кода, без деплоев, с одной переменной TELEGRAM_BOT_TOKEN. Похоже на заготовку. Удалять или трогать только с согласия Сабины.
 
 ## Как менять
-Правка `runtime/index.mjs` здесь сама в Railway не попадает. Пока сервис остаётся Railway Function, изменения переносятся вручную в редактор функции в Railway. Подключать автодеплой из этого репозитория только по решению Сабины и после проверки.
+Правка `runtime/index.mjs`, закоммиченная в `main`, сама разворачивается в Railway за 1–2 минуты. Цены, реквизиты и тексты оплаты меняются только после согласования с Сабиной. Перед пушем — `node --check runtime/index.mjs` (синтаксис) и просмотр диффа.

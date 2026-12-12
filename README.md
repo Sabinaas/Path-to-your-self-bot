@@ -10,8 +10,8 @@
 
 | Папка | Что внутри | Статус на 12.12.2026 |
 |---|---|---|
-| `website/` | Код сайта path-to-yourself.uz | Пусто: код пока только в ChatGPT Sites, ждём архив |
-| `bot/` | Код бота (Railway, сервис marixmap-runtime) | Пусто: ждём архив или источник деплоя |
+| `website/` | Код сайтов path-to-yourself.uz и psy-pws.uz | Копия из ChatGPT Sites; публикуются по-прежнему из Sites |
+| `bot/` | Код бота (Railway, сервис marixmap-runtime) | Railway разворачивает бота из `bot/runtime` при каждом пуше в `main` (с 12.12.2026) |
 | `generator/` | Расчёт матрицы, схема, сборка разбора в HTML и PDF, подарочный лендинг | Перенесено из Claude-проекта «Аналитик Матрица Судьбы» |
 | `docs/` | Статус, правила оформления, методология, перечень базы знаний | CURRENT_STATUS.md, KNOWLEDGE_BASE.md, methodology/ (00, 07–10) |
 
