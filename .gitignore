@@ -1,0 +1,26 @@
+# Секреты
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Готовые разборы клиентов и выгрузки
+razbory/
+output/
+*.pdf
+*_матрица.html
+
+# Книги и выдержки из книг
+sources/books/
+*.epub
+*.fb2
+
+# Служебное
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
