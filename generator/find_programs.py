@@ -34,4 +34,4 @@ def report(date):
 
 
 if __name__ == '__main__':
-    report(sys.argv[1] if len(sys.argv) > 1 else '12.11.1986')
+    report(sys.argv[1] if len(sys.argv) > 1 else '01.01.1990')

@@ -67,4 +67,4 @@ def block(date: str, heading: str = '### Чакры: символическая 
 
 
 if __name__ == '__main__':
-    print(block(sys.argv[1] if len(sys.argv) > 1 else '12.11.1986'))
+    print(block(sys.argv[1] if len(sys.argv) > 1 else '01.01.1990'))

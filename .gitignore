@@ -24,3 +24,9 @@ node_modules/
 Thumbs.db
 .vscode/
 .idea/
+
+# Данные бота и базы
+data/
+*.sqlite
+*.sqlite3
+*.db

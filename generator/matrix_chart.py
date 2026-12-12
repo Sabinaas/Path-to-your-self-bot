@@ -174,7 +174,7 @@ def build(date, title=None):
 
 
 if __name__ == '__main__':
-    date = sys.argv[1] if len(sys.argv) > 1 else '12.11.1986'
+    date = sys.argv[1] if len(sys.argv) > 1 else '01.01.1990'
     out = sys.argv[2] if len(sys.argv) > 2 else 'matrix.svg'
     open(out, 'w', encoding='utf-8').write(build(date))
     print('saved', out)
