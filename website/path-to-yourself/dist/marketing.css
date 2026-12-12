@@ -1,0 +1,103 @@
+/* November offer revision: retain the illustrated world, give the product a clear place. */
+.storybook .hero{grid-template-columns:1.08fr 1fr;gap:30px;padding-block:38px 48px}
+.storybook .hero h1{font-size:clamp(44px,5vw,68px);line-height:1.05;letter-spacing:-2px}
+.storybook .hero h1 em{color:#783b49;font-style:italic}
+.storybook .hero .eyebrow{font-size:12px;letter-spacing:.11em;margin-bottom:20px}
+.storybook .hero-product{font-size:21px;line-height:1.4;font-weight:600;margin-top:25px;color:#49392e}
+.storybook .hero .intro{font-size:16px;line-height:1.7;margin-top:17px;max-width:530px}
+.hero-offer{display:flex;align-items:center;gap:18px;margin-top:25px;padding:18px 0;border-block:1px solid #cbbba4}
+.hero-offer strong{font:34px/1.1 Georgia,serif;color:#783b49;white-space:nowrap}
+.hero-offer span{font-size:13px;line-height:1.6;color:#635448}
+.storybook .hero .actions{margin-top:22px;gap:18px}
+.storybook .hero-note{font-size:12px;line-height:1.6;max-width:520px;margin-top:16px}
+.storybook .offer-rail{border-radius:12px;background:#e4eadd;border:0;font-size:14px;color:#345350;padding:19px 12px}
+.storybook .story-topics{padding-block:62px 35px}
+.storybook .story-detail[open]{background:transparent;border:0;box-shadow:none}
+.storybook .story-detail>summary[data-tone]{background:transparent;box-shadow:none;color:#49392e;border:0;padding:12px 0;min-height:0;pointer-events:none;list-style:none}
+.storybook .story-detail>summary .disclosure-cue{display:none}
+.storybook .story-detail>summary h3{font-size:27px;color:#783b49;line-height:1.2}
+.storybook .story-detail p{padding:8px 0;font-size:16px;line-height:1.7}
+.storybook .story-detail .textlink{margin-left:0}
+.storybook .story-help{max-width:660px;margin:22px auto}
+.storybook .result-section{padding-block:54px}
+.result-heading{text-align:center;margin-bottom:36px}
+.storybook .result-section .deliver{gap:50px}
+.storybook .result-section .disclosure-body{padding:0}
+.storybook .result-section .document-scene{border-radius:120px 120px 18px 18px;background:linear-gradient(155deg,#eed8d6,#e0d6b9);min-height:550px}
+.storybook .result-section .document{box-shadow:0 24px 48px #673e4333}
+.storybook .result-section .features{margin-top:20px}
+.storybook .result-section .features li{padding:12px 0}
+.storybook .result-section .features p{font-size:15px}
+.storybook .products{border-radius:22px;background:#eee0d5;padding:46px 0;margin-bottom:48px}
+.storybook .products>.wrap{padding-inline:30px}
+.storybook .products .section-head{align-items:center;gap:30px;margin-bottom:30px;text-align:left}
+.storybook .products .section-head>p{font-size:16px;max-width:430px}
+.storybook .product.featured{background:#3f6060}
+.storybook .product.featured .product-details{color:#fffaf2}
+.storybook .product-details{border:0;background:transparent}
+.storybook .product-details>summary{display:none}
+.storybook .product-details .disclosure-body{padding:0;background:transparent}
+.storybook .product ul{margin-block:18px 22px}
+.storybook .product li{padding:7px 0;font-size:15px}
+.storybook .product .price{font-size:39px}
+.storybook .product .desc{font-size:16px;line-height:1.65}
+.storybook .product .requirements,.storybook .product .price-note{font-size:13px;line-height:1.6}
+.storybook .gift{display:grid;grid-template-columns:1fr 200px;gap:22px}
+.storybook .gift>div:first-child{grid-column:1;grid-row:1}
+.storybook .gift .story-gift{grid-column:2;grid-row:1 / span 2;width:200px}
+.storybook .gift .gift-cta{grid-column:1;justify-self:start}
+.storybook .gift h3{font-size:30px}
+.storybook .gift p{font-size:16px}
+.storybook .estimate-result .btn{margin-top:20px;font-size:14px}
+.storybook .demo-next{border:1px solid #a36c78;background:#f0dce1;border-radius:14px;padding:28px;margin-top:26px}
+.storybook .demo-next h3{color:#783b49}
+.storybook .order-steps .steps{grid-template-columns:repeat(3,1fr);gap:30px}
+.storybook .order-steps .step p{font-size:16px}
+.storybook .order-steps .step h3{font-size:26px}
+.storybook .closing{background:#783b49;color:#fffaf2;padding:64px 25px}
+.storybook .closing :is(h2,p,.eyebrow){color:#fffaf2}
+.storybook .closing .eyebrow{opacity:.85}
+.storybook .closing p{max-width:650px;font-size:17px}
+.storybook .closing .closing-price{margin-block:22px;font-size:17px}
+.closing-price strong{font:36px Georgia,serif}
+.storybook .closing .purchase-cta{background:#fffaf2;color:#642c39;border-color:#fffaf2;font-size:17px}
+.storybook .closing .purchase-cta:hover{background:#ecd9c7}
+.closing-demo{display:block;margin:22px auto 0;color:#fffaf2;font-size:14px;text-underline-offset:5px}
+@media(max-width:900px){.hero-offer{display:block}.hero-offer span{display:block;margin-top:10px}.storybook .hero h1{font-size:50px}.storybook .hero-product{font-size:19px}.storybook .result-section .deliver{gap:30px}.storybook .products>.wrap{padding-inline:22px}}
+@media(max-width:650px){.storybook .hero{padding-block:28px;gap:22px}.storybook .hero h1{font-size:clamp(40px,11vw,54px);letter-spacing:-1.3px}.storybook .hero .eyebrow{font-size:11px;letter-spacing:.06em;margin-bottom:18px}.storybook .hero-product{font-size:19px;margin-top:20px}.storybook .hero .intro{font-size:16px}.hero-offer{display:flex;flex-wrap:wrap;gap:10px;padding-block:16px}.hero-offer strong{font-size:32px}.hero-offer span{font-size:13px;margin:0}.storybook .hero .actions{align-items:stretch;gap:15px}.storybook .hero .actions .textlink{text-align:center}.storybook .hero-note{font-size:12px}.storybook .hero-art{max-width:430px}.storybook .offer-rail{font-size:13px;gap:10px}.storybook .story-topics{padding-block:44px 20px}.storybook .story-detail>summary h3{font-size:26px}.storybook .result-section{padding-block:36px}.result-heading{margin-bottom:24px}.storybook .result-section .document-scene{min-height:430px;order:0}.storybook .result-section .deliver>div:last-child{order:1}.storybook .products{margin-inline:-10px;padding-block:32px;border-radius:16px}.storybook .products>.wrap{padding-inline:14px}.storybook .products .section-head{text-align:center}.storybook .products .section-head h2{font-size:36px}.storybook .product{padding:24px}.storybook .product .price{font-size:36px}.storybook .gift{grid-template-columns:1fr;padding:24px}.storybook .gift .story-gift{grid-column:1;grid-row:auto;justify-self:center}.storybook .gift .gift-cta{grid-column:1;justify-self:stretch}.storybook .gift h3{font-size:27px}.storybook .estimate{padding:24px}.storybook .order-steps .steps{grid-template-columns:1fr;gap:26px}.storybook .closing{padding:48px 22px}.storybook .closing h2{font-size:36px}.storybook .closing p{font-size:16px}.storybook .closing .purchase-cta{width:100%;max-width:340px}.storybook .demo-next{padding:22px}}
+.storybook .story-open{background:transparent;border:0}
+.storybook .story-heading h3{font-size:27px;color:#783b49;line-height:1.2;margin:12px 0}
+.storybook .nav .nav-cta.button-wine{background:#783b49;border-color:#783b49;color:#fffaf2}
+.storybook .nav .nav-cta.button-wine:hover{background:#642c39}
+.storybook .product.featured .product-details .disclosure-body{background:transparent;color:#fffaf2}
+.storybook .payment-option #telegram-order-link{background:#783b49;border-color:#783b49;color:#fffaf2}
+/* Reading sequence: introduction, core, then a concise description of each chapter. */
+.storybook .matrix-intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:54px;padding-block:62px;border-bottom:1px solid var(--line)}
+.storybook .matrix-intro h2{font-size:clamp(36px,4.3vw,56px)}
+.storybook .intro-explanation p{font-size:17px;line-height:1.75;color:var(--muted)}
+.storybook .intro-explanation .intro-lead{font-size:19px;color:var(--ink)}
+.storybook .intro-explanation h3{font-size:30px;color:#783b49;margin:26px 0 14px}
+.storybook .intro-explanation .intro-aside{margin-top:18px}
+.storybook .intro-explanation .method-note{font-size:14px;line-height:1.65;margin-top:20px}
+.storybook .reading-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.storybook .reading-actions .btn{font-size:14px;min-height:46px;padding:12px 17px;gap:8px}
+.storybook .reading-actions .demo-cta,.storybook .hero .demo-cta{background:#fffaf2;color:#3f6060;border:1px solid #3f6060;box-shadow:inset 0 1px 0 #ffffff80,0 3px 8px #49392e0a}
+.storybook .reading-actions .demo-cta:hover,.storybook .hero .demo-cta:hover{background:#e3ebe2;color:#294a4b}
+.contents-heading{max-width:800px;text-align:center;margin:0 auto 36px}
+.contents-heading p{max-width:630px;margin:22px auto 0;font-size:17px;color:var(--muted)}
+.chapter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch}
+.storybook .chapter-card{background:#fffaf2dd;border:1px solid #cbbba480;border-radius:18px;padding:30px;display:flex;flex-direction:column;position:relative;min-width:0;overflow:hidden}
+.storybook .chapter-card:nth-child(4n+2),.storybook .chapter-card:nth-child(4n+3){background:#e8ece2c9}
+.chapter-title{display:flex;gap:16px;align-items:baseline}
+.chapter-no{font:italic 25px Georgia,serif;color:#a57537;flex-shrink:0}
+.storybook .chapter-title h3{font-size:30px;line-height:1.18;color:#783b49}
+.storybook .chapter-card .chapter-question{font:italic 21px/1.4 Georgia,serif;color:#3f6060;margin-top:22px}
+.storybook .chapter-card .chapter-description{font-size:16px;line-height:1.7;color:var(--muted);margin-top:12px;margin-bottom:24px}
+.storybook .chapter-card .reading-actions{margin-top:auto}
+.chapter-art{width:160px;height:115px;align-self:flex-end;margin:12px 0 -12px;flex-shrink:0;mix-blend-mode:multiply}
+.chapter-art.story-pair{width:190px;height:130px}
+.storybook .product-demo{display:inline-block;color:#fffaf2;text-decoration:underline;text-underline-offset:5px;font-size:15px;margin-top:14px;padding:8px 0}
+.storybook #structure>.section-disclosure>.reading-actions{padding:0 25px 25px}
+.storybook #faq>.reading-actions{justify-content:center}
+@media(max-width:900px){.storybook .matrix-intro{gap:32px;grid-template-columns:.8fr 1.2fr}.storybook .chapter-card{padding:24px}.storybook .chapter-title h3{font-size:27px}.storybook .reading-actions .btn{font-size:13px;padding:12px 14px}}
+@media(max-width:650px){.storybook .matrix-intro{grid-template-columns:1fr;gap:24px;padding-block:42px}.storybook .matrix-intro h2{font-size:37px}.storybook .intro-explanation .intro-lead{font-size:18px}.storybook .intro-explanation p{font-size:16px}.storybook .intro-explanation .method-note{font-size:14px}.chapter-grid{grid-template-columns:1fr;gap:18px}.storybook .chapter-card{padding:24px}.storybook .chapter-title h3{font-size:27px}.chapter-title{gap:13px}.storybook .chapter-card .chapter-question{font-size:20px;margin-top:18px}.storybook .reading-actions{gap:10px}.storybook .reading-actions .btn{font-size:14px;flex:1 1 145px;padding:12px 10px}.contents-heading{margin-bottom:26px}.contents-heading h2{font-size:35px}.contents-heading p{font-size:16px}.chapter-art{height:105px;width:145px}.chapter-art.story-pair{width:170px;height:115px}.storybook .hero .demo-cta{width:100%}.storybook #structure>.section-disclosure>.reading-actions{padding:0 18px 20px}}

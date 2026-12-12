@@ -30,3 +30,6 @@ data/
 *.sqlite
 *.sqlite3
 *.db
+
+# Внутренние ID проектов ChatGPT Sites (копия в папке канала)
+website/*/.openai/

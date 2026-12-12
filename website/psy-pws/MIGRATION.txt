@@ -1,0 +1,24 @@
+PWS migration review — 22 November 2026
+
+SOURCE: https://psy-pws.uz, Tilda project 11099603.
+Preserved routes: /, /policy, /responsibility, /sabina.
+Working static output: dist/. Original public snapshot is separately saved as PWS_migration_backup_2026-11-22.zip.
+124 downloaded assets: images, fonts, styles, scripts. All HTML resource references resolve locally. Re-downloaded and decoded 21 compressed JS/CSS assets; all JavaScript syntax checks passed. Localized accordion vendor and its JS/CSS dependencies. Analytics and remote form scripts removed; CSP blocks outside runtime requests. Vendor credits retained.
+QA: desktop and 390px mobile rendering, enrollment popup, FAQ, all four pages loaded in browser. Secondary-page enrollment buttons route to main contact section. No real application submitted. Not a complete real-device or every-browser audit.
+
+REVIEW REQUIRED BEFORE PUBLIC LAUNCH
+1. Confirm Telegram +998772934599 (Sabina) and/or @aitolkyna as application destination. Current preview shows both existing-site contacts and a preview warning. Tilda form removed to avoid lost submissions.
+2. Confirm 3,500,000 UZS and enrollment status, preserved from current live site. Draft Google Doc not used.
+3. GetCourse is mentioned in preserved text; no direct GetCourse URL was found in these four pages. Private integration destination not accessible.
+4. Tilda Personal is unpaid. Settings explicitly restricted; export and form integration configuration not accessible. CRM reports unavailable on free plan. No lead CSV acquired. Existing leads may still be elsewhere; this has not been verified.
+5. Dashboard has 8 pages; public snapshot covers four linked pages only. Unpublished drafts and additional old versions not exported.
+6. Confirm email provider and export complete DNS zone including MX, SPF, DKIM, DMARC, verification, CAA, SRV before any DNS switch. Public lookup found no root MX/TXT answer; this does NOT verify that info@psy-pws.uz is absent or safe to change.
+
+DNS — NO CHANGES MADE
+Observed old values: apex A 176.57.66.196 TTL900; www CNAME psy-pws.uz. TTL900; NS ns1.tildadns.com. and ns2.tildadns.com. TTL7200. No apex AAAA answer in saved lookup.
+No domain has been added to the new Site, no domain registration or billing changed. Exact new DNS targets are not yet issued; obtain them from Sites custom-domain setup after approval and record before changes. Do not guess target IPs or nameservers.
+Keep email records intact. If nameserver migration becomes necessary, copy complete zone first, verify mail, DNSSEC and records, then change only after explicit approval. Prefer changing web records alone when supported.
+
+SWITCH PLAN
+After preview/contact approval and mail-zone verification: record exact platform domain targets; preserve old zone export and TTLs; apply only required web/validation records; wait for validation and HTTPS; verify /, /policy, /responsibility, /sabina, links, mobile, inbox/send, and actual enrollment path with consent.
+ROLLBACK: restore captured prior web records; if NS changed restore previous NS only with the full zone and DNSSEC state verified. Check HTTPS and mail. Rollback to Tilda works only while it continues serving; expired subscription can make that unavailable. Keep portable dist for alternate hosting.

@@ -1,0 +1,113 @@
+/* Quiet satin surfaces: a small highlight, consistent depth, no animation loop. */
+.storybook .rail.story-intro{display:block;padding:34px 22px;text-align:center}
+.storybook .story-intro p{max-width:820px;margin:auto;font:italic 22px/1.65 Georgia,'Times New Roman',serif;letter-spacing:0;color:var(--ink)}
+.storybook .editorial-note blockquote{max-width:820px;margin:0 auto;font:italic 28px/1.5 Georgia,'Times New Roman',serif;color:#3f6060}
+.storybook .editorial-note small,.storybook .editorial-verse small{display:block;margin-top:18px;font:12px/1.5 Arial,sans-serif;letter-spacing:.08em;color:var(--muted)}
+.storybook .relationship-note{margin:4px 12px 22px;padding:12px 16px;border-left:0;color:#642c39;font:italic 18px/1.55 Georgia,'Times New Roman',serif}
+.storybook .relationship-note cite{display:block;margin-top:8px;font:11px/1.5 Arial,sans-serif;color:var(--muted)}
+.storybook .editorial-verse{padding:58px 22px;text-align:center;border-top:1px solid var(--line)}
+.storybook .editorial-verse>span{display:block;margin-bottom:18px;color:#a57537;font-size:24px}
+.storybook .editorial-verse p{font:italic 24px/1.8 Georgia,'Times New Roman',serif;color:#642c39}
+@media(max-width:650px){.storybook .rail.story-intro{padding:28px 6px}.storybook .story-intro p{font-size:20px;line-height:1.65}.storybook .editorial-note blockquote{font-size:23px}.storybook .editorial-verse{padding:40px 12px}.storybook .editorial-verse p{font-size:20px;line-height:1.75}}
+.storybook{--satin:linear-gradient(180deg,#ffffff17 0%,#ffffff08 46%,#ffffff00 49%,#00000008 100%)}
+.storybook details>summary[data-tone]{transition:box-shadow .16s,border-color .16s}
+.storybook :is(a,button):is(.button-green,.button-wine,.menu),
+.storybook .btn.ghost:is(.button-green,.button-wine),
+.storybook details>summary[data-tone] .disclosure-cue,
+.storybook .story-detail>summary[data-tone],
+.storybook details[open]>summary[data-tone]{background-image:var(--satin);box-shadow:inset 0 1px 0 #ffffff40,inset 0 -1px 0 #00000018,0 3px 7px #49392e18}
+.storybook :is(a,button):is(.button-green,.button-wine,.menu):hover,
+.storybook .btn.ghost:is(.button-green,.button-wine):hover,
+.storybook .story-detail>summary[data-tone]:hover{background-image:var(--satin);box-shadow:inset 0 1px 0 #ffffff55,inset 0 -1px 0 #00000018,0 5px 12px #49392e22}
+.storybook :is(.tab,.demo-topic-button)[aria-selected=true],
+.storybook .demo-topic-button[aria-pressed=true],
+.storybook .nav a[aria-current=location]{background-image:var(--satin)}
+.storybook :is(.button-green,.button-wine,.menu,summary).is-pressed{box-shadow:inset 0 2px 5px #00000028,0 0 0 3px #a5753733!important}
+.storybook .disclosure-cue :is(.cue-open,.cue-close,.cue-icon){color:inherit;-webkit-text-fill-color:currentColor}
+.storybook .q{border-top:0;padding-top:0}
+.storybook .product.featured .product-details>summary[data-tone]{color:var(--control)}
+.storybook .product.featured .product-details>summary[data-tone] .disclosure-title{color:var(--control)}
+.storybook .product.featured .product-details>summary[data-tone] .disclosure-cue{background-color:var(--control);color:#fffaf2;border-color:var(--control)}
+.storybook .product.featured .product-details[open]>summary[data-tone],.storybook .product.featured .product-details[open]>summary[data-tone] .disclosure-title{color:#fffaf2}
+.storybook .product.featured .product-details[open]>summary[data-tone] .disclosure-cue{background-color:#fffaf2;color:var(--control);border-color:#fffaf2}
+.storybook .questions{align-items:start;gap:24px}
+.storybook .card-disclosure>summary[data-tone]{min-height:210px;align-content:start}
+.storybook .card-disclosure>summary[data-tone] h3{margin:0;line-height:1.3}
+.storybook .card-disclosure>summary[data-tone] h3{flex-basis:100%}
+.storybook details[open]>summary[data-tone]:hover{background-color:var(--control);background-image:var(--satin)}
+.storybook .story-detail[open]>summary[data-tone]:hover{background-color:var(--control-dark)}
+.storybook .card-disclosure>summary[data-tone]>.disclosure-cue{margin-top:4px;margin-left:0}
+.storybook details[open]>summary[data-tone]>.disclosure-title,.storybook .card-disclosure[open]>summary[data-tone]>span:not(.disclosure-cue){color:#fffaf2}
+.storybook .faq-list summary[data-tone]{font-size:16px;line-height:1.55}
+.storybook .footer-top a:not(.brand){text-decoration:underline;text-underline-offset:4px;border-radius:6px;min-height:44px}
+.storybook .footer-top a:not(.brand):hover{color:#783b49;background:#f1e2e5}
+.storybook input:not([type=radio]):not([type=checkbox]),.storybook select,.storybook textarea{min-height:46px;font-size:16px}
+.storybook button:disabled{box-shadow:none!important;background-image:none!important;transform:none!important}
+.storybook :is(a,button,summary):focus-visible{outline:3px solid #a57537;outline-offset:4px}
+@media(max-width:650px){.storybook .card-disclosure>summary[data-tone]{min-height:0;padding:20px;gap:14px}.storybook .questions{gap:18px}.storybook .question-section{padding:48px 0}.storybook .card-disclosure>summary[data-tone] h3{font-size:27px}.storybook .disclosure-cue{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.storybook :is(button,a,summary){transition:none!important}}
+
+/* Reading position is indicated in navigation, without framing the text. */
+.storybook .section.reading-active,.storybook .products.reading-active{box-shadow:none;background-color:transparent}
+.storybook .selected-section{outline:none;box-shadow:none}
+.storybook .demo-heading,.storybook .demo form{max-width:800px;margin-left:auto;margin-right:auto}
+.storybook .demo-heading{text-align:center}
+.storybook .demo-heading>p{max-width:65ch;margin:24px auto 30px;text-align:left;font-size:17px;line-height:1.75}
+.storybook .demo-heading h2{text-wrap:balance}
+.storybook .demo-heading h2 br{display:none}
+.storybook .demo-heading .eyebrow{display:block;line-height:1.7}
+.storybook :is(.hero-note,.story-help,.demo-fine,.price-note,.requirements,.payment-note,.disclosure-help,.map-caption,.launch-note,.disclaimer,.copy,.editorial-note small,.editorial-verse small,.relationship-note cite,.demo-sources ul,.demo-result-grid figcaption){font-size:15px;line-height:1.7}
+.storybook :is(.eyebrow,.demo-sources h4){font-size:14px;line-height:1.7;letter-spacing:.1em}
+.storybook .demo label{font-size:16px;line-height:1.5}
+.storybook .demo-calculations :is(p,dl){font-size:15px;line-height:1.7}
+.storybook :is(.note,.demo-connection,.relationship-note){border-left:0;padding:20px;background:#eee7d955;border-radius:10px}
+.storybook .nav{font-size:14px;gap:12px}
+.storybook .nav a{white-space:normal}
+.storybook .section-head,.storybook .question-head{text-align:center}
+.storybook .section-head>p,.storybook .question-head>p{margin-left:auto;margin-right:auto}
+@media(max-width:1100px) and (min-width:651px){.storybook .header{flex-wrap:wrap;justify-content:center;gap:16px}.storybook .nav{flex-basis:100%;justify-content:center;flex-wrap:wrap;font-size:14px}}
+@media(max-width:650px){
+ .storybook .wrap{padding-left:20px;padding-right:20px}
+ .storybook .nav{left:-20px;right:-20px;font-size:16px}
+ .storybook .demo-heading h2{font-size:clamp(32px,8.8vw,42px);line-height:1.18;letter-spacing:-.5px}
+ .storybook .demo-heading .eyebrow{font-size:13px;letter-spacing:.08em;margin-bottom:22px}
+ .storybook .demo-heading>p{font-size:17px;line-height:1.7;margin-top:24px}
+ .storybook .demo form{padding:20px;border-radius:10px}
+ .storybook .section{padding-top:44px;padding-bottom:44px}
+ .storybook .hero-note,.storybook .disclosure-cue{font-size:14px}
+ .storybook .hero .actions{flex-direction:column}
+ .storybook .hero .actions .btn{font-size:16px;min-height:48px}
+ .storybook .section-disclosure>summary h2{font-size:clamp(28px,7.5vw,36px);line-height:1.25;text-wrap:balance}
+ .storybook .prose p,.storybook .panel p{font-size:17px;line-height:1.7}
+ .storybook .demo-controls input{letter-spacing:0;font-size:18px;padding:14px}
+ .storybook .demo-controls .btn{font-size:16px;padding:14px 10px;white-space:normal;min-height:50px}
+ .storybook .demo-fine{font-size:15px}
+}
+
+.order-page .fine,.order-page .optional,.order-page .disclosure-help{font-size:15px;line-height:1.7}
+.order-page .delivery-choice{border:0;padding:0;margin:26px 0;min-width:0}
+.order-page .delivery-choice legend{font-weight:600;font-size:18px;margin-bottom:12px}
+.order-page .delivery-choice label{display:flex;align-items:center;gap:12px;padding:16px;border:1px solid #9e907a;border-radius:10px;margin:10px 0;cursor:pointer}
+.order-page .delivery-choice label:has(input:checked){border:2px solid #3f6060;background:#e5ece5;padding:15px}
+.order-page .delivery-choice input{width:20px;height:20px;min-height:20px;flex-shrink:0;accent-color:#3f6060}
+.order-page .notice{border-left:0;padding:22px;border-radius:10px}
+
+/* Reading highlights belong to navigation, never vertical rails on content. */
+.storybook .reading-active,.storybook .selected-section{box-shadow:none;outline:none}
+.storybook .estimate-result{border-left:0}
+.storybook .header{height:auto;min-height:92px;padding-block:20px;flex-wrap:wrap}
+.storybook .nav{flex-wrap:wrap;flex:1 1 720px;justify-content:flex-end}
+.storybook .support-panel{max-width:800px;margin:48px auto;padding:28px;background:#e5ece5;border-radius:16px;text-align:center}
+.storybook .support-panel h3,.storybook .support-panel h2{font-size:30px;line-height:1.25;margin:0 0 16px}
+.storybook .support-panel p{font-size:16px;line-height:1.7;margin:0 auto 20px;max-width:62ch;text-align:left}
+.storybook .support-link{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:14px 20px;border:1px solid var(--button-bg);border-radius:10px;font-size:16px;font-weight:600;line-height:1.4;text-decoration:none;text-align:center}
+.storybook .support-panel .fine{font-size:15px;margin-top:18px;margin-bottom:0}
+.storybook .order-support{margin-block:28px}
+.storybook .order-support{padding:20px}
+.storybook .order-support p{text-align:center;margin-bottom:14px}
+.order-page .notice{font-size:16px;line-height:1.7}
+.order-page header>a:last-child{font-size:14px}
+.storybook #inside p,.storybook #process p,.storybook .estimate :is(p,label){font-size:16px;line-height:1.7}
+.storybook .estimate small{font-size:15px;line-height:1.7}
+@media(min-width:651px){.storybook .header{justify-content:center}.storybook .nav{flex-basis:100%;justify-content:center}}
+@media(max-width:650px){.storybook .header{min-height:82px;padding:17px 0;flex-wrap:nowrap}.storybook .nav{justify-content:flex-start}.storybook .support-panel{margin:32px 20px;padding:24px 20px}.storybook .order-support{margin:28px 0}.storybook .support-panel h3,.storybook .support-panel h2{font-size:27px}.storybook .support-link{width:100%;padding-inline:12px}}

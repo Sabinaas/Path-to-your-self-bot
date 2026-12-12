@@ -13,7 +13,7 @@
 |---|---|---|---|
 | Сайт path-to-yourself.uz | ChatGPT Sites (put-k-sebe-matrix.sabinams.chatgpt.site), домен у aHOST | Нет (только смотреть опубликованный сайт в браузере) | Работает; код только внутри Sites |
 | Сайт psy-pws.uz | ChatGPT Sites (pws-course.sabinams.chatgpt.site) | Нет | Не проверялся 12.12 |
-| Исходники сайта (git) | Внутренняя рабочая копия Sites: `/workspace/sites/path-to-yourself/.sites-checkout`; исторический коммит `ec7074d3d79e4619e0b021180baa7e3b02722ec1` | Нет | Коммита нет ни в одном репозитории на GitHub (поиск по хэшу пуст) |
+| Исходники сайта | GitHub `website/` (выгрузка из ChatGPT Sites 12.12.2026), копия в папке канала `website/` | Да | Правки вносить в `dist/` и загружать в Sites вручную |
 | Локальная папка | `C:\Projects\Path_to_Yourself` на компьютере Сабины | Нет: папка не подключена к Claude | Не проверено, есть ли там актуальная копия |
 | Бот @MarixmapBot | Railway: проект path-to-yourself, сервис marixmap-runtime (Railway Function, Bun, SQLite на томе /data); копия кода в репозитории `bot/runtime/index.mjs` | Да, чтение (коннектор Railway, 12.12) | Последний деплой 09.11.2026, успешный. Цена на сервере переключилась сама 11.12: 177 000 сум / 820 ⭐ + 22 000 / 102 ⭐ за взрослого |
 | Сервис marixmap-bot | Railway, тот же проект | Да, чтение | Пустой: без кода и деплоев, одна переменная с токеном. Заготовка; удалять только по решению Сабины |
@@ -82,7 +82,7 @@
 ## 7. Что нужно от Сабины
 
 1. ~~Репозиторий~~ — создан 12.12: `Sabinaas/Path-to-your-self-bot` (пока публичный, Сабина сделает приватным).
-2. Код сайта: выгрузить из ChatGPT Sites архив файлов (или скопировать папку `website/` из `C:\Projects\Path_to_Yourself`) и прислать сюда. 12.12 пришёл архив `Path_to_Yourself_docs_snapshot_2026-12-12.zip` — в нём только документы (лежат в `docs/chatgpt-snapshot-2026-11-09/`), кода сайта нет: по его же отчёту ChatGPT не смог выгрузить исходники Sites.
+2. ~~Код сайта~~ — 12.12 выгружен из ChatGPT Sites: `website/path-to-yourself/` (v34, совпадает с живым сайтом) и `website/psy-pws/` (v4, превью переноса с Tilda, ещё не запущено). Цены и canonical в коде не менялись.
 3. ~~Код бота~~ — получен 12.12 через коннектор Railway (сервис хранит код в настройках как Railway Function), лежит в `bot/runtime/index.mjs`.
 4. ~~Скриншот Railway~~ — не нужен, сервисы прочитаны через коннектор.
 5. Документы: прислать актуальные AGENTS.md, PROJECT_PASSPORT.md, CURRENT_STATUS.md, docs/PROJECT_INSTRUCTIONS.md (из ChatGPT или папки).

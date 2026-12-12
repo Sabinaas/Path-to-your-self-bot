@@ -1,0 +1,55 @@
+/* Native disclosure controls stay usable while scripts load. */
+.disclosure-help{font-size:14px;color:var(--muted);margin:28px 0 12px;max-width:680px}
+.folded-section{padding:22px 0!important}
+.section-disclosure,.reading-disclosure,.terms-disclosure{border:1px solid #ccb0ba;border-radius:14px;background:var(--paper);overflow:hidden}
+.section-disclosure>summary,.reading-disclosure>summary,.terms-disclosure>summary,.form-disclosure>summary,.card-disclosure>summary,.product-details>summary,.faq-list summary,.demo-calculations>summary{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;list-style:none;cursor:pointer;min-height:56px;text-align:left}
+summary::-webkit-details-marker{display:none}
+.section-disclosure>summary,.reading-disclosure>summary,.terms-disclosure>summary{padding:24px}
+.section-disclosure>summary>.eyebrow,.reading-disclosure>summary>.eyebrow,.form-disclosure>summary>.eyebrow{flex-basis:100%;margin-bottom:0}
+.section-disclosure>summary h2{font-size:clamp(28px,3.5vw,43px);flex:1;min-width:0}
+.section-disclosure>summary br{display:none}
+.section-disclosure>summary em:before{content:' '}
+.reading-disclosure>summary h3,.terms-disclosure>summary h2,.form-disclosure>summary h2,.card-disclosure>summary h3{flex:1;min-width:0;margin:0}
+.section-disclosure>.disclosure-body,.reading-disclosure>.disclosure-body,.terms-disclosure>.disclosure-body{padding:8px 24px 26px}
+.disclosure-cue{display:inline-flex;align-items:center;gap:10px;flex-shrink:0;border:1px solid currentColor;border-radius:24px;padding:7px 12px;color:var(--wine);font:600 12px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;letter-spacing:0;text-transform:none;margin-left:auto}
+.disclosure-cue .cue-close{display:none}
+details[open]>summary .cue-open{display:none}
+details[open]>summary .cue-close{display:inline}
+.cue-icon{display:inline-block;font-size:20px;line-height:1;transition:transform .2s}
+details[open]>summary .cue-icon{transform:rotate(180deg)}
+.section-disclosure[open],.reading-disclosure[open],.terms-disclosure[open]{border-color:var(--wine);box-shadow:0 12px 28px #63334418}
+details[open]>summary{border-bottom:1px solid #d9cbc6}
+.section-disclosure[open]>summary,.reading-disclosure[open]>summary,.terms-disclosure[open]>summary{background:#f4e7e9}
+details>summary:focus-visible{outline:3px solid var(--wine);outline-offset:-4px;border-radius:10px}
+.section-disclosure .explorer{margin-top:24px}
+.section-disclosure .deliver{gap:36px}
+.section-disclosure .document-scene{min-height:480px}
+.card-disclosure>summary{padding:8px 0 18px;align-items:flex-start}
+.card-disclosure>summary>span:not(.disclosure-cue){flex-basis:100%}
+.card-disclosure>summary .disclosure-cue{flex-basis:auto}
+.card-disclosure>.disclosure-body{padding:18px 12px}
+.card-disclosure[open]{background:var(--paper);border-radius:8px;box-shadow:0 10px 24px #63334418}
+.product-details>summary{padding:12px 0;font-size:14px}
+.product.featured .disclosure-cue{color:#fff1e3}
+.product-details>.disclosure-body{padding-top:0}
+.product-details ul{margin-top:10px}
+.reading-disclosure>summary h3{font-size:26px}
+.demo-reading .reading-disclosure{height:auto}
+.form-disclosure>summary{padding-right:0}
+.form-disclosure>summary:after,.form-disclosure[open]>summary:after,.faq-list summary:after,.faq-list details[open] summary:after{content:none}
+.faq-list summary{padding:18px 0;gap:12px}
+.faq-list summary .disclosure-cue{margin-left:auto}
+.terms-disclosure>summary h2{font-size:26px;color:var(--ink)}
+.terms-disclosure p{margin-top:18px}
+.form-disclosure[open]>summary{padding-bottom:18px}
+@media(max-width:600px){
+ .section-disclosure>summary,.reading-disclosure>summary,.terms-disclosure>summary{padding:18px}
+ .section-disclosure>.disclosure-body,.reading-disclosure>.disclosure-body,.terms-disclosure>.disclosure-body{padding:4px 18px 22px}
+ .section-disclosure>summary h2,.reading-disclosure>summary h3,.form-disclosure>summary h2,.terms-disclosure>summary h2,.card-disclosure>summary h3{flex-basis:100%}
+ .section-disclosure>summary .disclosure-cue,.reading-disclosure>summary .disclosure-cue,.form-disclosure>summary .disclosure-cue,.terms-disclosure>summary .disclosure-cue,.card-disclosure>summary .disclosure-cue{margin-left:0}
+ .section-disclosure .deliver{grid-template-columns:1fr;gap:20px}
+ .section-disclosure .document-scene{min-height:400px;padding:22px}
+ .faq-list summary .disclosure-cue{margin-left:0}
+ #review-button{white-space:normal;font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){.cue-icon{transition:none}}

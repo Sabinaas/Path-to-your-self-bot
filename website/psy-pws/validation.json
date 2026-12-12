@@ -1,0 +1,26 @@
+{
+  "index.html": {
+    "local_references": 123,
+    "missing_assets": [],
+    "forms": 0,
+    "external_scripts": []
+  },
+  "responsibility/index.html": {
+    "local_references": 26,
+    "missing_assets": [],
+    "forms": 0,
+    "external_scripts": []
+  },
+  "policy/index.html": {
+    "local_references": 26,
+    "missing_assets": [],
+    "forms": 0,
+    "external_scripts": []
+  },
+  "sabina/index.html": {
+    "local_references": 46,
+    "missing_assets": [],
+    "forms": 0,
+    "external_scripts": []
+  }
+}

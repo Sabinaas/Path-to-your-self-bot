@@ -1,0 +1,7 @@
+#rec1746794323 .tn-accordion-card:not(.collapsed){
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+#rec1746794323 .tn-accordion-card:not(.collapsed) .tn-atom__img {
+    filter: contrast(0%) brightness(2) !important;
+}

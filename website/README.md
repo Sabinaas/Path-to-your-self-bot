@@ -1,7 +1,16 @@
 # website/
 
-Код сайта path-to-yourself.uz. Сейчас пусто.
+Код двух сайтов, выгруженный из ChatGPT Sites 12.12.2026 (архивы с Google Диска Сабины).
 
-Источник: ChatGPT Sites (put-k-sebe-matrix.sabinams.chatgpt.site), рабочая копия Sites `/workspace/sites/path-to-yourself/.sites-checkout`, исторический коммит ec7074d3d79e4619e0b021180baa7e3b02722ec1. Возможна копия в `C:\Projects\Path_to_Yourself\website`.
+| Папка | Сайт | Версия Sites | Что внутри |
+|---|---|---|---|
+| `path-to-yourself/` | path-to-yourself.uz (put-k-sebe-matrix.sabinams.chatgpt.site) | v34 | `dist/` — статический сайт: главная, `order.html`, 3 SEO-страницы, JS анкеты и демо-матрицы, robots.txt, sitemap.xml |
+| `psy-pws/` | psy-pws.uz | v4 | Перенос сайта с Tilda (22.11.2026): `dist/` (4 страницы и ассеты), `MIGRATION.txt` (что проверить до запуска), служебные скрипты переноса |
 
-Как перенести: выгрузить все файлы сайта из Sites (или скопировать папку website) и положить сюда одним коммитом «Импорт сайта из ChatGPT Sites (дата)». После этого сверить с живым сайтом.
+Важно:
+- path-to-yourself: текст главной и SEO-страниц совпадает с живым сайтом на 12.12. В HTML записаны обе цены (110 000 / 177 000 сум, 510 / 820 ⭐) и даты смены; правку текста цены и canonical `/order` → `order.html` не вносили — ждут согласования Сабины.
+- psy-pws: живой psy-pws.uz по-прежнему на Tilda (DNS Tilda). Эта выгрузка — превью нового сайта на Sites; домен и DNS не переключались. Перед запуском — пункты из `MIGRATION.txt`.
+- `prepare.py` и `repair.py` — скрипты, которыми ChatGPT собирал перенос; они ссылаются на его рабочие папки и для правок сайта не нужны.
+- `.openai/hosting.json` (ID проектов Sites) не публикуется в репозитории, копия лежит в папке канала.
+
+Правки: менять файлы в `dist/`, затем загружать в соответствующий проект ChatGPT Sites (автосинхронизации нет).
