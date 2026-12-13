@@ -5,7 +5,7 @@ const $=id=>document.getElementById(id),form=$('request-form');let sequence=0,dr
 const value=id=>$(id).value.trim(),chosen=name=>form.querySelector(`input[name="${name}"]:checked`).value;
 const amount=n=>new Intl.NumberFormat('ru-RU').format(n)+' сум';
 const date=n=>new Date(n).toLocaleString('ru-RU',{timeZone:'Asia/Tashkent'})+' (Ташкент)';
-function pricing(){const promo=Date.now()<Date.parse('2026-12-11T00:00:00+05:00'),count=$('companions').children.length;const total=(promo?110000:177000)+count*22000;$('quote').textContent=amount(total);$('price-note').textContent=(promo?'110 000 сум по 10 декабря 2026 включительно. С 11 декабря — 177 000 сум.':'Индивидуальный разбор — 177 000 сум.')+(count?` Дополнения: ${count} × 22 000 сум.`:'');return total;}
+function pricing(){const count=$('companions').children.length;const total=177000+count*22000;$('quote').textContent=amount(total);$('price-note').textContent='Индивидуальный разбор — 177 000 сум.'+(count?` Дополнения: ${count} × 22 000 сум.`:'');return total;}
 function purpose(){const gift=chosen('purpose')==='gift';$('recipient-wrap').hidden=!gift;$('gift-wrap').hidden=!gift;$('recipient').required=gift;$('birth-label').textContent=gift?'Дата рождения получателя':'Твоя дата рождения';}
 function resetReview(){reviewAmount=null;$('review').hidden=true;$('form-error').textContent='';form.querySelectorAll('[aria-invalid]').forEach(el=>el.removeAttribute('aria-invalid'));}
 function revealField(id){let node=$(id).parentElement;while(node){if(node.tagName==='DETAILS')node.open=true;node=node.parentElement;}}
